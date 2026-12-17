@@ -2,7 +2,7 @@ module github.com/giantswarm/kubeconfig/v4
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/giantswarm/microerror v0.4.1
